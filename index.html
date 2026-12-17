@@ -2,7 +2,7 @@
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#090811"><title>REFREX | نسخه آزمایشی 0.3</title>
+<meta name="theme-color" content="#090811"><title>REFREX | نسخه آزمایشی 0.4</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@500;600;700;800;900&display=swap');
 :root{--bg:#090811;--panel:rgba(28,23,43,.78);--panel2:#171321;--line:rgba(174,137,255,.23);--violet:#9568ff;--light:#d0baff;--muted:#a49bad;--green:#73d6a0;--red:#ff8c9b}
@@ -35,7 +35,7 @@ h1{font-size:23px;margin:0 0 15px;font-weight:900}h2{font-size:18px;margin:0 0 1
 </style></head>
 <body>
 <main class="app">
-<header><div><div class="brand">REFREX</div><div class="sub">شبکه تبادل رفرال · نسخه آزمایشی 0.3</div></div><button class="avatar" onclick="toast('اعلان‌ها در نسخه آزمایشی نمایشی هستند')">◈</button></header>
+<header><div><div class="brand">REFREX</div><div class="sub">شبکه تبادل رفرال · نسخه آزمایشی 0.4</div></div><button class="avatar" onclick="toast('اعلان‌ها در نسخه آزمایشی نمایشی هستند')">◈</button></header>
 
 <section class="page active" id="home">
 <h1>خوش اومدی 👋</h1>
@@ -69,18 +69,18 @@ h1{font-size:23px;margin:0 0 15px;font-weight:900}h2{font-size:18px;margin:0 0 1
 <h1>حساب کاربری</h1><div class="glass" style="padding:18px;display:flex;align-items:center;gap:13px"><div class="avatar" style="width:55px;height:55px;font-size:24px">◈</div><div><b>کاربر آزمایشی</b><div class="muted">شناسه: DEMO-013</div></div><span class="pill" style="margin-right:auto">آزمایشی</span></div>
 <div class="section"><h2>آمار فعالیت</h2><div class="statgrid"><div class="glass statbox"><b>12</b><span>رفرال انجام‌شده</span></div><div class="glass statbox"><b>8</b><span>رفرال دریافت‌شده</span></div><div class="glass statbox"><b id="profileProjectCount">0</b><span>پیش‌نویس‌های من</span></div><div class="glass statbox"><b>94%</b><span>نرخ موفقیت نمونه</span></div></div></div>
 <div class="section glass" style="padding:16px"><h2>پیش‌نویس‌های من</h2><div id="myDrafts"></div><button class="btn secondary full" style="margin-top:10px" onclick="go('submit')">＋ ساخت پروژه جدید</button></div><div class="section glass" style="padding:16px"><h2>دعوت دوستان</h2><p class="muted">لینک دعوت اختصاصی پس از اتصال ربات تلگرام ساخته می‌شود.</p><button class="btn secondary full" onclick="toast('لینک دعوت در نسخه واقعی ساخته می‌شود')">دریافت لینک دعوت</button></div>
-<div class="section glass" style="padding:16px"><h2>تنظیمات و پشتیبانی</h2><div class="walletrow"><span>زبان</span><b>فارسی</b></div><div class="walletrow"><span>پشتیبانی</span><b>به‌زودی</b></div><div class="walletrow"><span>نسخه برنامه</span><b>0.3 Demo</b></div></div>
+<div class="section glass" style="padding:16px"><h2>تنظیمات و پشتیبانی</h2><div class="walletrow"><span>زبان</span><b>فارسی</b></div><div class="walletrow"><span>پشتیبانی</span><b>به‌زودی</b></div><div class="walletrow"><span>نسخه برنامه</span><b>0.4 Demo</b></div></div>
 </section>
 
 <section class="page" id="submit">
 <h1>ثبت پروژه جدید</h1><p class="muted">فرم چندمرحله‌ای را تکمیل کن. در پایان، اطلاعات فقط به‌صورت پیش‌نویس در همین مرورگر ذخیره می‌شود.</p>
 <div class="glass" style="padding:16px"><div class="stepbar" id="wizardBar"><span class="done"></span><span></span><span></span><span></span></div><div class="stepcaption" id="wizardCaption">مرحله 1 از 4 · اطلاعات پایه</div>
 <form id="projectForm" onsubmit="return false">
-<div class="wizardstep" data-step="0"><h2>اطلاعات پایه پروژه</h2><div class="field"><label>نام پروژه</label><input id="pname" maxlength="45" placeholder="مثلاً پروژه نمونه من" required></div><div class="field"><label>نوع پروژه</label><select id="ptype"><option>ربات</option><option>مینی‌اپ</option><option>کانال</option><option>گروه</option><option>وب‌سایت</option></select></div><div class="field"><label>لینک دعوت یا آدرس پروژه</label><input id="plink" type="url" placeholder="https://t.me/..." required></div><div class="field"><label>توضیحات پروژه</label><textarea id="pdesc" maxlength="500" placeholder="هدف پروژه و کاری که کاربر باید انجام دهد..."></textarea></div></div>
+<div class="wizardstep" data-step="0"><h2>اطلاعات پایه پروژه</h2><div class="field"><label>نام پروژه</label><input id="pname" maxlength="45" placeholder="مثلاً پروژه نمونه من" required></div><div class="field"><label>نوع پروژه</label><select id="ptype"><option>ربات</option><option>مینی‌اپ</option><option>کانال</option><option>گروه</option><option>وب‌سایت</option></select></div><div class="field"><label>لینک دعوت یا آدرس پروژه</label><input id="plink" type="text" inputmode="url" autocomplete="url" placeholder="https://t.me/... یا t.me/username" required><div class="tiny">لینک تلگرام را با یا بدون https وارد کن.</div></div><div class="field"><label>توضیحات پروژه</label><textarea id="pdesc" maxlength="500" placeholder="هدف پروژه و کاری که کاربر باید انجام دهد..."></textarea></div></div>
 <div class="wizardstep" data-step="1" hidden><h2>شرایط پذیرش حساب</h2><div class="field"><label>نوع حساب مجاز</label><select id="accountRule"><option>فقط حساب جدید</option><option>حساب جدید و قدیمی</option><option>فقط حساب قدیمی</option></select></div><div class="field"><label>شرایط تکمیلی حساب</label><textarea id="accountNotes" placeholder="محدودیت‌ها یا توضیحات لازم..."></textarea></div><div class="hint">در این نسخه فقط شرایط ثبت می‌شود؛ تشخیص سن حساب یا راستی‌آزمایی آن پیاده‌سازی نشده است.</div></div>
 <div class="wizardstep" data-step="2" hidden><h2>مراحل مأموریت</h2><div class="field"><label>مراحل انجام (هر مرحله در یک خط)</label><textarea id="stepsInput" required placeholder="ورود به لینک پروژه&#10;اجرای دستور شروع&#10;تکمیل فعالیت موردنیاز"></textarea></div><div class="field"><label>سطح سختی</label><select id="difficulty"><option>آسان</option><option selected>متوسط</option><option>دشوار</option><option>تخصصی</option></select></div><div class="field"><label>زمان تخمینی انجام</label><select id="estimatedTime"><option>کمتر از 1 دقیقه</option><option selected>1 تا 3 دقیقه</option><option>3 تا 10 دقیقه</option><option>بیش از 10 دقیقه</option></select></div></div>
 <div class="wizardstep" data-step="3" hidden><h2>تعداد و پاداش</h2><div class="field"><label>تعداد رفرال موردنیاز</label><input id="pcount" type="number" min="1" max="10000" value="20" required></div><div class="field"><label>اعتبار پیشنهادی هر رفرال (CR)</label><select id="preward"><option value="5">5 CR — آسان</option><option value="10" selected>10 CR — متوسط</option><option value="20">20 CR — دشوار</option><option value="30">30 CR — تخصصی</option></select></div><div class="glass" style="padding:12px;margin:12px 0"><div class="walletrow"><span>هزینه کل تخمینی</span><b id="totalCost">200 CR</b></div><div class="muted">تعداد رفرال × پاداش هر رفرال. این مبلغ فقط برآورد است و اعتباری رزرو یا کسر نمی‌شود.</div></div><div class="field"><label>روش احتمالی تأیید</label><select id="verifyMethod"><option>اتصال API یا Webhook مقصد</option><option>Telegram Bot API با دسترسی لازم</option><option>Postback امضاشده سایت خارجی</option><option>هنوز مشخص نیست</option></select></div><div class="hint">انتخاب روش تأیید به‌تنهایی اتصال معتبر ایجاد نمی‌کند. تا بررسی فنی و فعال‌شدن اتصال، پروژه قابل انتشار در بازار واقعی نیست.</div></div>
-<div class="btnrow"><button class="btn secondary" type="button" id="wizardBack" onclick="wizardPrev()" disabled>مرحله قبل</button><button class="btn" type="button" id="wizardNext" onclick="wizardNext()">ادامه</button></div></form></div><div class="disclaimer">پیش‌نویس فقط در حافظه همین مرورگر ذخیره می‌شود؛ اطلاعات به سرور ارسال نمی‌شود.</div></section>
+<div class="btnrow"><button class="btn secondary" type="button" id="wizardBack" onclick="wizardPrev()" disabled>مرحله قبل</button><button class="btn" type="button" id="wizardNext" onclick="wizardNext()">ادامه</button></div><button class="btn secondary full" type="button" style="margin-top:10px" onclick="saveTemporaryForm(true)">ذخیره موقت اطلاعات</button><div class="draft-note" id="autosaveStatus" aria-live="polite">ذخیره خودکار پس از تغییر اطلاعات فعال است.</div></form></div><div class="disclaimer">اطلاعات فرم و پیش‌نویس‌ها فقط در حافظه همین مرورگر ذخیره می‌شوند؛ چیزی به سرور ارسال نمی‌شود.</div></section>
 
 <section class="page" id="history"><h1>تاریخچه فعالیت</h1><div class="glass" style="padding:16px" id="historyList"></div></section>
 </main>
@@ -116,13 +116,54 @@ document.getElementById('pcount').addEventListener('input',updateCost);document.
 renderProjects();renderWallet();renderHistory();
 </script><script>
 /* REFREX 0.3: local-only prototype enhancements. No real verification or credit transfer. */
-const REFREX_STORE='refrex_demo_v03';
+const REFREX_STORE='refrex_demo_v04';
+const REFREX_FORM_STORE='refrex_form_draft_v04';
 const REFREX_INITIAL={drafts:[],activity:[{title:'ورود به نسخه آزمایشی',status:'موفق'},{title:'مشاهده پروژه‌های نمونه',status:'انجام شد'}],taskProgress:{}};
 let refrexData=(()=>{try{return {...REFREX_INITIAL,...JSON.parse(localStorage.getItem(REFREX_STORE)||'{}')}}catch(e){return {...REFREX_INITIAL}}})();
 let wizardIndex=0;
 function persistRefrex(){try{localStorage.setItem(REFREX_STORE,JSON.stringify(refrexData));return true}catch(e){toast('ذخیره‌سازی مرورگر در دسترس نیست');return false}}
 function safeText(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function validHttpUrl(v){try{let u=new URL(v);return u.protocol==='https:'||u.protocol==='http:'?u.href:''}catch(e){return ''}}
+function normalizeProjectUrl(value){
+  let raw=String(value||'').trim();
+  if(!raw)return '';
+  if(/^t\.me\//i.test(raw)) raw='https://'+raw;
+  else if(/^www\./i.test(raw)) raw='https://'+raw;
+  else if(!/^https?:\/\//i.test(raw)) raw='https://'+raw;
+  try{
+    const u=new URL(raw);
+    if(!['http:','https:'].includes(u.protocol))return '';
+    const host=u.hostname.toLowerCase();
+    if(host==='t.me' || host==='telegram.me'){
+      if(!/^\/[A-Za-z0-9_+./-]+$/.test(u.pathname))return '';
+      return u.href;
+    }
+    if(!host.includes('.') || host.startsWith('.') || host.endsWith('.'))return '';
+    return u.href;
+  }catch(e){return ''}
+}
+function validHttpUrl(v){return normalizeProjectUrl(v)}
+function collectFormData(){
+ const ids=['pname','ptype','plink','pdesc','accountRule','accountNotes','stepsInput','difficulty','estimatedTime','pcount','preward','verifyMethod'];
+ const data={};ids.forEach(id=>{const el=document.getElementById(id);if(el)data[id]=el.value});
+ data.wizardIndex=wizardIndex;data.savedAt=new Date().toISOString();return data;
+}
+function restoreFormData(showMessage=false){
+ try{
+  const raw=localStorage.getItem(REFREX_FORM_STORE);if(!raw)return false;
+  const data=JSON.parse(raw);if(!data||typeof data!=='object')return false;
+  Object.keys(data).forEach(id=>{if(id==='wizardIndex'||id==='savedAt')return;const el=document.getElementById(id);if(el&&typeof data[id]==='string')el.value=data[id]});
+  wizardIndex=Math.min(3,Math.max(0,Number(data.wizardIndex)||0));updateWizard();
+  if(showMessage)toast('اطلاعات فرم قبلی بازیابی شد');return true;
+ }catch(e){if(showMessage)toast('بازیابی اطلاعات قبلی ممکن نشد');return false}
+}
+function saveTemporaryForm(showToast=false){
+ try{localStorage.setItem(REFREX_FORM_STORE,JSON.stringify(collectFormData()));
+  const status=document.getElementById('autosaveStatus');if(status)status.textContent='آخرین ذخیره: همین حالا';
+  if(showToast)toast('اطلاعات فرم موقتاً ذخیره شد');return true;
+ }catch(e){toast('ذخیره‌سازی مرورگر ممکن نشد؛ فضای ذخیره‌سازی را بررسی کن');return false}
+}
+let autosaveTimer=null;
+function scheduleFormSave(){clearTimeout(autosaveTimer);autosaveTimer=setTimeout(()=>saveTemporaryForm(false),250)}
 function refrexAllProjects(){return [...projects,...refrexData.drafts.map(d=>({...d,icon:'✧',demo:true,draft:true}))]}
 function projectCard(p,button='جزئیات'){return `<article class="glass project"><div class="projecttop"><div class="projecticon">${safeText(p.icon||'✧')}</div><div class="projectname">${safeText(p.name)}<div class="muted">${safeText(p.type)} · سطح ${safeText(p.level)}</div></div><span class="status ${p.draft?'status-warn':''}">${p.draft?'پیش‌نویس محلی':'نمونه آزمایشی'}</span></div><div class="meta"><span>پاداش پیشنهادی هر رفرال</span><b>${fmt(p.reward)} CR</b></div><div class="meta" style="border:0;margin-top:7px;padding-top:0"><span>${fmt(p.count||0)} رفرال · ${safeText(p.time||'زمان نامشخص')}</span><span class="tiny">${(p.steps||[]).length} مرحله</span></div><button class="btn secondary full" style="margin-top:12px" onclick="openProject('${safeText(p.id)}')">${button}</button></article>`}
 function renderProjects(){let all=refrexAllProjects();document.getElementById('featured').innerHTML=all.slice(0,2).map(p=>projectCard(p)).join('');document.getElementById('marketList').innerHTML=all.map(p=>projectCard(p,'مشاهده جزئیات')).join('');document.getElementById('exchangeList').innerHTML=all.map(p=>projectCard(p,'مشاهده مأموریت')).join('');renderMyDrafts()}
@@ -133,16 +174,17 @@ function toggleTaskStep(id,index,checked){let arr=refrexData.taskProgress[id]||[
 function autoSelect(){let list=projects.filter(p=>!p.draft);if(!list.length){toast('مأموریت نمونه‌ای وجود ندارد');return}let chosen=list.find(p=>(refrexData.taskProgress[p.id]||[]).length===0)||list[0];toast('یک مأموریت نمونه به‌صورت آزمایشی انتخاب شد');openProject(chosen.id)}
 const wizardNames=['اطلاعات پایه','شرایط حساب','مراحل مأموریت','تعداد و پاداش'];
 function updateWizard(){document.querySelectorAll('.wizardstep').forEach((el,i)=>el.hidden=i!==wizardIndex);document.querySelectorAll('#wizardBar span').forEach((el,i)=>el.classList.toggle('done',i<=wizardIndex));document.getElementById('wizardCaption').textContent=`مرحله ${wizardIndex+1} از 4 · ${wizardNames[wizardIndex]}`;document.getElementById('wizardBack').disabled=wizardIndex===0;document.getElementById('wizardNext').textContent=wizardIndex===3?'بررسی پیش‌نویس':'ادامه';updateCost()}
-function validateWizard(){if(wizardIndex===0){let n=document.getElementById('pname'),u=document.getElementById('plink');if(!n.value.trim()){n.focus();toast('نام پروژه را وارد کن');return false}if(!validHttpUrl(u.value)){u.focus();toast('لینک معتبر http یا https وارد کن');return false}}if(wizardIndex===2&&!document.getElementById('stepsInput').value.split('\n').map(x=>x.trim()).filter(Boolean).length){toast('حداقل یک مرحله وارد کن');return false}if(wizardIndex===3){let c=Number(document.getElementById('pcount').value);if(!Number.isInteger(c)||c<1||c>10000){toast('تعداد رفرال باید بین 1 تا 10,000 باشد');return false}}return true}
-function wizardNext(){if(!validateWizard())return;if(wizardIndex<3){wizardIndex++;updateWizard()}else previewDraft()}
-function wizardPrev(){if(wizardIndex>0){wizardIndex--;updateWizard()}}
+function validateWizard(){if(wizardIndex===0){let n=document.getElementById('pname'),u=document.getElementById('plink');if(!n.value.trim()){n.focus();toast('نام پروژه را وارد کن');return false}const normalized=normalizeProjectUrl(u.value);if(!normalized){u.focus();toast('لینک معتبر تلگرام یا وب‌سایت وارد کن');return false}u.value=normalized;}if(wizardIndex===2&&!document.getElementById('stepsInput').value.split('\n').map(x=>x.trim()).filter(Boolean).length){toast('حداقل یک مرحله وارد کن');return false}if(wizardIndex===3){let c=Number(document.getElementById('pcount').value);if(!Number.isInteger(c)||c<1||c>10000){toast('تعداد رفرال باید بین 1 تا 10,000 باشد');return false}}return true}
+function wizardNext(){if(!validateWizard())return;if(wizardIndex<3){wizardIndex++;updateWizard();saveTemporaryForm(false)}else previewDraft()}
+function wizardPrev(){if(wizardIndex>0){wizardIndex--;updateWizard();saveTemporaryForm(false)}}
 function updateCost(){let c=Number(document.getElementById('pcount')?.value)||0,r=Number(document.getElementById('preward')?.value)||0;let el=document.getElementById('totalCost');if(el)el.textContent=fmt(c*r)+' CR'}
-function readDraftForm(){return {id:'draft-'+Date.now(),name:document.getElementById('pname').value.trim(),type:document.getElementById('ptype').value,link:validHttpUrl(document.getElementById('plink').value),desc:document.getElementById('pdesc').value.trim(),accountRule:document.getElementById('accountRule').value,accountNotes:document.getElementById('accountNotes').value.trim(),steps:document.getElementById('stepsInput').value.split('\n').map(x=>x.trim()).filter(Boolean),level:document.getElementById('difficulty').value,time:document.getElementById('estimatedTime').value,count:Number(document.getElementById('pcount').value),reward:Number(document.getElementById('preward').value),verification:document.getElementById('verifyMethod').value,createdAt:new Date().toLocaleString('fa-IR')}}
+function readDraftForm(){return {id:'draft-'+Date.now(),name:document.getElementById('pname').value.trim(),type:document.getElementById('ptype').value,link:normalizeProjectUrl(document.getElementById('plink').value),desc:document.getElementById('pdesc').value.trim(),accountRule:document.getElementById('accountRule').value,accountNotes:document.getElementById('accountNotes').value.trim(),steps:document.getElementById('stepsInput').value.split('\n').map(x=>x.trim()).filter(Boolean),level:document.getElementById('difficulty').value,time:document.getElementById('estimatedTime').value,count:Number(document.getElementById('pcount').value),reward:Number(document.getElementById('preward').value),verification:document.getElementById('verifyMethod').value,createdAt:new Date().toLocaleString('fa-IR')}}
 function previewDraft(){let d=readDraftForm();document.getElementById('modalTitle').textContent='بررسی پیش‌نویس پروژه';document.getElementById('modalBody').innerHTML=`<b>${safeText(d.name)}</b><div class="walletrow"><span>نوع پروژه</span><b>${safeText(d.type)}</b></div><div class="walletrow"><span>تعداد رفرال</span><b>${fmt(d.count)}</b></div><div class="walletrow"><span>پاداش هر رفرال</span><b>${fmt(d.reward)} CR</b></div><div class="walletrow"><span>هزینه کل تخمینی</span><b>${fmt(d.count*d.reward)} CR</b></div><div class="walletrow"><span>شرایط حساب</span><b>${safeText(d.accountRule)}</b></div><div class="walletrow"><span>روش تأیید انتخابی</span><b>${safeText(d.verification)}</b></div><h3>مراحل تعریف‌شده</h3>${d.steps.map((x,i)=>`<div class="taskstep"><span class="stepnum">${i+1}</span><b>${safeText(x)}</b></div>`).join('')}<div class="hint">نتیجه بررسی اولیه: <b>نیازمند اتصال و بررسی فنی</b>. روش انتخابی وجود API معتبر را اثبات نمی‌کند. پروژه منتشر نمی‌شود و هیچ اعتباری رزرو یا کسر نخواهد شد.</div><div class="btnrow"><button class="btn secondary" onclick="closeModal()">بازگشت</button><button class="btn" onclick="saveDraft()">ذخیره پیش‌نویس</button></div>`;document.getElementById('modalback').classList.add('show')}
-function saveDraft(){let d=readDraftForm();if(refrexData.drafts.some(x=>x.name===d.name&&x.link===d.link)){toast('پیش‌نویسی با همین نام و لینک وجود دارد');return}refrexData.drafts.unshift(d);refrexData.activity.unshift({title:'ذخیره پیش‌نویس: '+d.name,status:'محلی · آزمایشی'});if(!persistRefrex())return;closeModal();document.getElementById('projectForm').reset();document.getElementById('pcount').value=20;document.getElementById('preward').value='10';wizardIndex=0;updateWizard();renderProjects();renderMyDrafts();toast('پیش‌نویس در همین مرورگر ذخیره شد');go('profile')}
+function saveDraft(){let d=readDraftForm();if(refrexData.drafts.some(x=>x.name===d.name&&x.link===d.link)){toast('پیش‌نویسی با همین نام و لینک وجود دارد');return}refrexData.drafts.unshift(d);refrexData.activity.unshift({title:'ذخیره پیش‌نویس: '+d.name,status:'محلی · آزمایشی'});if(!persistRefrex())return;closeModal();document.getElementById('projectForm').reset();document.getElementById('pcount').value=20;document.getElementById('preward').value='10';wizardIndex=0;try{localStorage.removeItem(REFREX_FORM_STORE)}catch(e){}updateWizard();renderProjects();renderMyDrafts();toast('پیش‌نویس در همین مرورگر ذخیره شد');go('profile')}
 function renderHistory(){let el=document.getElementById('historyList');if(!el)return;el.innerHTML=refrexData.activity.map(x=>`<div class="historyrow"><span>${safeText(x.title)}</span><span class="muted">${safeText(x.status)}</span></div>`).join('')}
-function resetDemo(){if(!confirm('پیش‌نویس‌ها و تغییرات آزمایشی این مرورگر پاک شوند؟'))return;localStorage.removeItem(REFREX_STORE);refrexData={...REFREX_INITIAL,drafts:[],activity:[...REFREX_INITIAL.activity],taskProgress:{}};renderProjects();renderMyDrafts();renderHistory();toast('داده‌های نسخه آزمایشی بازنشانی شدند')}
+function resetDemo(){if(!confirm('پیش‌نویس‌ها و تغییرات آزمایشی این مرورگر پاک شوند؟'))return;localStorage.removeItem(REFREX_STORE);localStorage.removeItem(REFREX_FORM_STORE);refrexData={...REFREX_INITIAL,drafts:[],activity:[...REFREX_INITIAL.activity],taskProgress:{}};renderProjects();renderMyDrafts();renderHistory();toast('داده‌های نسخه آزمایشی بازنشانی شدند')}
 document.getElementById('pcount').addEventListener('input',updateCost);document.getElementById('preward').addEventListener('change',updateCost);
-renderProjects();renderMyDrafts();updateWizard();renderHistory();
+document.getElementById('projectForm').querySelectorAll('input,select,textarea').forEach(el=>{el.addEventListener('input',scheduleFormSave);el.addEventListener('change',scheduleFormSave)});
+renderProjects();renderMyDrafts();updateWizard();restoreFormData(false);renderHistory();
 </script>
 </body></html>

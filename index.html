@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090910">
+<title>REFREX — نمونه آزمایشی</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@500;600;700;800;900&display=swap');
+:root{--bg:#090910;--panel:rgba(30,25,48,.72);--line:rgba(171,133,255,.24);--violet:#8b5cff;--light:#c5aaff;--muted:#aaa4b8}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 85% 0%,#28174b 0,transparent 35%),radial-gradient(ellipse at 0% 60%,#17132b 0,transparent 38%),var(--bg);color:#fff;font-family:"Vazirmatn",Tahoma,sans-serif;font-weight:800;min-height:100vh}
+button{font:inherit;color:inherit;cursor:pointer}
+.app{max-width:480px;margin:auto;padding:22px 17px 100px}
+header{display:flex;align-items:center;justify-content:space-between;margin:5px 2px 25px}
+.brand{font-size:30px;font-weight:900;letter-spacing:1px;color:#c5aaff;text-shadow:0 0 24px #8b5cff66}
+.tag{font-size:11px;color:var(--muted);font-weight:700}
+.avatar{width:42px;height:42px;border-radius:15px;display:grid;place-items:center;background:linear-gradient(145deg,#39265d,#171322);border:1px solid var(--line);font-size:19px}
+h1{font-size:23px;line-height:1.6;margin:0 0 15px;font-weight:900}
+.balance{position:relative;overflow:hidden;padding:22px;border:1px solid rgba(185,151,255,.4);border-radius:25px;background:linear-gradient(135deg,rgba(103,64,174,.38),rgba(29,23,46,.76));box-shadow:0 18px 55px #0008,inset 0 1px #ffffff18}
+.balance:after{content:"";position:absolute;width:190px;height:190px;border-radius:50%;background:#a879ff20;filter:blur(30px);left:-75px;top:-95px}
+.eyebrow{font-size:12px;color:#d4c4f4;font-weight:800}
+.amount{font-size:38px;direction:ltr;text-align:right;font-weight:900;letter-spacing:-1px;margin:6px 0 17px;color:#d4bdff}
+.amount small{font-size:16px;color:#fff}
+.stats{display:flex;justify-content:space-between;border-top:1px solid #ffffff20;padding-top:13px;font-size:12px;color:#d6cde5}
+.stats b{display:block;color:white;font-size:15px;font-weight:900;margin-top:3px;direction:ltr}
+.section{margin-top:27px}
+.section-title{font-size:17px;font-weight:900;margin-bottom:13px}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.action,.project,.quick{border:1px solid var(--line);background:var(--panel);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-radius:19px;box-shadow:inset 0 1px #ffffff0d}
+.action{padding:17px 14px;text-align:right;min-height:120px;transition:.18s}
+.action:active{transform:scale(.97);border-color:#b99aff}
+.symbol{width:39px;height:39px;display:grid;place-items:center;border-radius:13px;background:#8b5cff22;color:#c6aaff;font-size:21px;margin-bottom:12px}
+.action strong{font-size:15px;font-weight:900;display:block}
+.action span:last-child{font-size:11px;color:var(--muted);font-weight:700;display:block;margin-top:4px}
+.project{padding:15px;margin-top:10px}
+.project-head{display:flex;align-items:center;gap:11px}
+.project-icon{width:43px;height:43px;border-radius:14px;background:#8b5cff25;display:grid;place-items:center;font-size:21px}
+.project-name{flex:1;font-size:14px;font-weight:900}
+.verified{font-size:10px;color:#b9f4d0;background:#1b553a66;border:1px solid #4b9d7355;padding:5px 9px;border-radius:20px}
+.project-meta{display:flex;justify-content:space-between;border-top:1px solid #ffffff16;margin-top:13px;padding-top:11px;color:var(--muted);font-size:11px}
+.project-meta b{color:#d4bdff;font-size:14px;font-weight:900;direction:ltr}
+.bottom{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(480px,100%);padding:12px 9px calc(12px + env(safe-area-inset-bottom));display:flex;justify-content:space-around;background:rgba(13,11,22,.9);border-top:1px solid var(--line);backdrop-filter:blur(22px)}
+.nav{background:none;border:0;color:#918a9e;font-size:10px;font-weight:800;display:grid;gap:4px;justify-items:center;min-width:55px}
+.nav i{font-style:normal;font-size:19px}
+.nav.active{color:#c6aaff}
+.toast{position:fixed;bottom:90px;left:50%;transform:translate(-50%,15px);opacity:0;background:#241b36;border:1px solid var(--line);border-radius:14px;padding:11px 16px;font-size:12px;transition:.25s;white-space:nowrap}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+footer{text-align:center;color:#716b7b;font-size:10px;font-weight:700;margin-top:25px}
+</style>
+</head>
+<body>
+<main class="app">
+<header>
+ <div><div class="brand">REFREX</div><div class="tag">شبکه تبادل رفرال</div></div>
+ <div class="avatar">◈</div>
+</header>
+<h1>خوش اومدی 👋</h1>
+<section class="balance">
+ <div class="eyebrow">موجودی اعتبار شما</div>
+ <div class="amount">1,250 <small>CR</small></div>
+ <div class="stats">
+  <div>اعتبار کسب‌شده<b>2,400 CR</b></div>
+  <div>اعتبار مصرف‌شده<b>1,150 CR</b></div>
+ </div>
+</section>
+<section class="section">
+ <div class="section-title">چه کاری می‌خوای انجام بدی؟</div>
+ <div class="actions">
+  <button class="action" onclick="notify('بخش ثبت پروژه در نسخه بعدی تکمیل می‌شود')"><span class="symbol">＋</span><strong>ثبت پروژه</strong><span>لینک دعوت خودت رو ثبت کن</span></button>
+  <button class="action" onclick="notify('بخش تبادل رفرال در نسخه بعدی تکمیل می‌شود')"><span class="symbol">⇄</span><strong>تبادل رفرال</strong><span>برای دیگران رفرال انجام بده</span></button>
+ </div>
+</section>
+<section class="section">
+ <div class="section-title">پروژه‌های منتخب</div>
+ <article class="project">
+  <div class="project-head"><div class="project-icon">✧</div><div class="project-name">پروژه نمونه</div><div class="verified">✓ تأییدشده</div></div>
+  <div class="project-meta"><span>ربات تلگرامی · سطح آسان</span><b>10 CR</b></div>
+ </article>
+ <article class="project">
+  <div class="project-head"><div class="project-icon">⬡</div><div class="project-name">پروژه نمونه ۲</div><div class="verified">✓ تأییدشده</div></div>
+  <div class="project-meta"><span>مینی‌اپ · سطح متوسط</span><b>20 CR</b></div>
+ </article>
+</section>
+<footer>REFREX · نمونه آزمایشی رابط کاربری · اطلاعات نمایشی هستند</footer>
+</main>
+<nav class="bottom">
+ <button class="nav active" onclick="notify('صفحه خانه')"><i>⌂</i>خانه</button>
+ <button class="nav" onclick="notify('بازار پروژه‌ها در نسخه بعدی')"><i>▦</i>بازار</button>
+ <button class="nav" onclick="notify('تبادل رفرال در نسخه بعدی')"><i>⇄</i>تبادل</button>
+ <button class="nav" onclick="notify('کیف پول در نسخه بعدی')"><i>◈</i>کیف پول</button>
+ <button class="nav" onclick="notify('حساب کاربری در نسخه بعدی')"><i>◎</i>حساب</button>
+</nav>
+<div class="toast" id="toast"></div>
+<script>
+let timer;
+function notify(message){
+ const t=document.getElementById('toast');t.textContent=message;t.classList.add('show');
+ clearTimeout(timer);timer=setTimeout(()=>t.classList.remove('show'),2300);
+}
+</script>
+</body></html>
